@@ -4,9 +4,14 @@ One WebdriverIO test for wallet visibility and three live API tests for portfoli
 
 ## Quick start
 
-Use Node.js 26.12.1 or later. With nvm, run `nvm install` to use the version in `.nvmrc`. Node.js 24.22.1+ (24.x) is also supported.
+Use Node.js 26.12.1 or later. Node.js 24.22.1+ (24.x) is also supported.
+
+WebdriverIO manages browser and driver setup automatically. The first run may download additional binaries.
 
 ```bash
+git clone https://github.com/ogi-m/wallet-e2e-api-tests.git
+cd wallet-e2e-api-tests
+nvm install          # optional, if using nvm
 npm ci
 npm run typecheck
 npm run test:unit    # offline
@@ -24,6 +29,8 @@ Each E2E run accepts the onboarding terms and creates a disposable wallet in a f
 | Firefox headed | `npm run test:e2e -- --browser=firefox` | Passed |
 | Firefox headless | `npm run test:e2e -- --browser=firefox --headless` | Passed |
 | Chrome headless | `npm run test:e2e -- --headless` | Blocked by the live site (`Too many requests`) |
+
+In Chrome headless, the test timed out waiting for the Get started button. The failure screenshot showed a 'Too many requests' response from the live site.
 
 The test:
 
