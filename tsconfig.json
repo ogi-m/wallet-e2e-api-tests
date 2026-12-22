@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "target": "es2024",
+    "module": "nodenext",
+    "types": ["node", "mocha", "@wdio/globals/types", "@wdio/mocha-framework"],
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": ["api", "e2e"]
+}
